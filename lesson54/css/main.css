@@ -1,0 +1,86 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+nav {
+  padding: 15px 0px;
+  background-color: rgba(128, 128, 128, 0.637);
+  margin-bottom: 15px;
+}
+
+nav .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav .container .logo h1 {
+  color: darkblue;
+  font-size: 30px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+nav .container .btn button {
+  padding: 10px 20px;
+  background: transparent;
+  border: none;
+  color: darkblue;
+  font-size: 20px;
+}
+
+.hero .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.hero .container form {
+  padding: 10px 70px;
+  box-shadow: 2px -2px 6px gray;
+}
+
+.hero .container form input {
+  font-size: 15px;
+  padding: 2px 0px;
+  border: none;
+  outline: none;
+  border-bottom: 4px solid gray;
+  color: darkblue;
+}
+
+.hero .container .btn button {
+  padding: 10px 20px;
+  background: transparent;
+  border: none;
+  box-shadow: 2px -2px 6px gray;
+}
+
+.sectionOne .container .cards {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.sectionOne .container .cards .card {
+  width: 20%;
+  border: 1px solid red;
+  margin-bottom: 10px;
+}
+
+.sectionOne .container .cards .card img {
+  width: 100%;
+}
+
+
+
+.sectionOne .container .cards .card  .row{
+padding: 2px 30px;
+}
